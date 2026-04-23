@@ -47,7 +47,7 @@ export default function Navbar() {
             textDecoration: "none",
           }}
         >
-          <span style={{ fontSize: "1.5rem" }}></span>
+          <span style={{ fontSize: "1.5rem" }}>🧪</span>
           <span className="gradient-text">ByteBite</span>
         </Link>
 

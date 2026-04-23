@@ -3,6 +3,7 @@ import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 import FoodBackground from "./components/FoodBackground";
 import { AuthProvider } from "./context/AuthContext";
 import "./styles/globals.css";
@@ -14,6 +15,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
         <FoodBackground />
         <Navbar />
         <App />
+        <Footer />
       </AuthProvider>
     </BrowserRouter>
   </React.StrictMode>

@@ -17,7 +17,7 @@ export default function App() {
       <Route path="/signup" element={<Signup />} />
 
       {/* Protected app routes */}
-      <Route path="/" element={<ProtectedRoute><Home /></ProtectedRoute>} />
+      <Route path="/" element={<Home />} />
       <Route path="/deconstruct" element={<ProtectedRoute><Deconstruct /></ProtectedRoute>} />
       <Route path="/substitute" element={<ProtectedRoute><Substitute /></ProtectedRoute>} />
       <Route path="/explore" element={<ProtectedRoute><Explore /></ProtectedRoute>} />

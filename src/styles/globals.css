@@ -238,28 +238,14 @@ input, select, textarea {
   margin: 0 auto;
 }
 
-/* ─── Grid ─── */
-.grid-2 {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-}
-
-.grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.grid-4 {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
+/* ─── Common Spacing ─── */
+.section-padding {
+  padding: 100px 0;
 }
 
 @media (max-width: 768px) {
-  .grid-2, .grid-3, .grid-4 {
-    grid-template-columns: 1fr;
+  .section-padding {
+    padding: 60px 0;
   }
 }
 
@@ -345,7 +331,7 @@ input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 80px 24px 40px; /* 80px top = navbar height */
+  padding: 64px 24px 40px; /* 64px top = navbar height */
   position: relative;
   overflow: hidden;
 }
