@@ -54,78 +54,57 @@ export default function Home() {
   return (
     <div style={{ paddingTop: "64px", display: "flex", flexDirection: "column", minHeight: "100vh" }}>
       {/* Hero Section */}
-      <section style={{ position: "relative", padding: "120px 0 80px", overflow: "hidden" }}>
+      <section style={{ position: "relative", padding: "140px 0 100px", overflow: "hidden" }}>
         <div
           style={{
             position: "absolute", top: "-200px", left: "-100px",
             width: "600px", height: "600px", borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(251,191,36,0.08) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(251,191,36,0.1) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
-        <div
-          style={{
-            position: "absolute", bottom: "-300px", right: "-150px",
-            width: "700px", height: "700px", borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(244,63,94,0.06) 0%, transparent 70%)",
-            pointerEvents: "none",
-          }}
-        />
-
+        
         <div className="container" style={{ position: "relative", textAlign: "center" }}>
           {mounted && (
             <motion.div
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 60 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
+              transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
             >
-              {/* <div
-                style={{
-                  display: "inline-flex", alignItems: "center", gap: "8px",
-                  padding: "8px 20px", borderRadius: "var(--radius-full)",
-                  background: "rgba(251,191,36,0.08)", border: "1px solid rgba(251,191,36,0.2)",
-                  fontSize: "14px", color: "var(--amber-400)", marginBottom: "32px", fontWeight: 600,
-                }}
-              >
-                <Sparkles size={16} />
-                Powered by FlavorDB &amp; RecipeDB
-              </div> */}
-
               <h1
                 style={{
-                  fontSize: "clamp(2.5rem, 7vw, 5.5rem)", fontWeight: 900,
-                  lineHeight: 1.05, marginBottom: "32px", letterSpacing: "-0.04em",
+                  fontSize: "clamp(3rem, 8vw, 6rem)", fontWeight: 900,
+                  lineHeight: 1.0, marginBottom: "36px", letterSpacing: "-0.05em",
                 }}
               >
                 Guilt-Free
                 <br />
                 <span className="gradient-text">Comfort Food</span>
                 <br />
-                <span style={{ fontSize: "0.55em", fontWeight: 500, color: "var(--text-secondary)" }}>
+                <span style={{ fontSize: "0.5em", fontWeight: 500, color: "var(--text-secondary)", opacity: 0.8 }}>
                   Engineered by Molecular AI
                 </span>
               </h1>
 
               <p
                 style={{
-                  fontSize: "19px", color: "var(--text-muted)", maxWidth: "600px",
-                  margin: "0 auto 48px", lineHeight: 1.8,
+                  fontSize: "20px", color: "var(--text-muted)", maxWidth: "640px",
+                  margin: "0 auto 56px", lineHeight: 1.8,
                 }}
               >
                 ByteBite uses computational gastronomy to decode flavor at the molecular level,
                 helping you find healthy food that actually satisfies your cravings.
               </p>
 
-              <div style={{ display: "flex", justifyContent: "center", gap: "16px", flexWrap: "wrap" }}>
+              <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
                 <Link to="/deconstruct">
-                  <button className="btn-primary">
-                    <Beaker size={18} />
-                    Start Deconstructing
-                    <ArrowRight size={16} />
+                  <button className="btn-primary" style={{ padding: "16px 36px", fontSize: "16px" }}>
+                    <Beaker size={20} />
+                    Explore Alternatives
                   </button>
                 </Link>
                 <Link to="/visualize">
-                  <button className="btn-secondary">Explore Flavor Map</button>
+                  <button className="btn-secondary" style={{ padding: "16px 36px", fontSize: "16px" }}>Get Started</button>
                 </Link>
               </div>
             </motion.div>

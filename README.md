@@ -371,6 +371,39 @@ The original `ZenByte/frontend/` and `ZenByte/backend/` folders are **untouched 
 
 ---
 
+## Team Contributions
+
+- **Ashish Kr Keshri**:
+  - Developed the **Substitute** (alternative food) logic and matching algorithms.
+  - Implemented interactive animations and advanced parallax effects.
+  - Designed and led the overall UI/UX strategy.
+  - Performed critical updates including UI polishing, spacing improvements, and component enhancements.
+- **Adarsh Yadav**:
+  - Implemented the **Login and Register** functionality using `localStorage` for persistent sessions.
+- **Aryan Tiwari**:
+  - Led the **Code Deconstruction** and structuring efforts, ensuring modularity and clean component architecture.
+- **Rohan Panday**:
+  - Developed the **Explore** section and implemented the underlying data analysis logic.
+
+---
+
+## Development Process
+
+- **Offline Collaboration**: The core of the project was developed collaboratively in an offline environment.
+- **Modular Integration**: Individual modules were later pushed to separate repositories to maintain version clarity.
+- **Manual Attribution**: Contributions are described here manually to accurately reflect each member's role beyond what the final commit history might show.
+
+---
+
+## Recent Updates by Ashish
+
+- **UI Spacing Improvements**: Overhauled container logic and vertical rhythm for a more professional layout.
+- **Interactive Animations**: Added high-end parallax backgrounds and smooth staggered entrance sequences.
+- **Component Enhancements**: Upgraded the global Footer, Navbar logo, and molecular transformation cards.
+- **UX Refinements**: Polished button states, glassmorphism effects, and overall visual accessibility.
+
+---
+
 ## Credits
 
 - **FlavorDB** — Flavor molecule database by IIIT Delhi: [cosylab.iiitd.edu.in/flavordb](https://cosylab.iiitd.edu.in/flavordb/)
